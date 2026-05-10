@@ -1,5 +1,5 @@
-# Fruits-360 images (huge — download separately; see README)
-Dataset/
+# Optional full Fruits-360 copy (repo ships ~10% under Dataset/fruits-360/)
+Dataset/fruits-360-full/
 
 # Python
 __pycache__/

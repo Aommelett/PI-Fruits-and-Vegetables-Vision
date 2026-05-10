@@ -18,7 +18,21 @@ On a Pi with a desktop and live preview, switch OpenCV to the full GUI wheel (se
 
 ## Dataset
 
-Training data is **not** in this repo (too large). Download [Fruits-360](https://www.kaggle.com/datasets/moltean/fruits) into `Dataset/fruits-360/` if you want to re-run `lightweight_cnn.ipynb`.
+The repository includes about **10%** of [Fruits-360](https://www.kaggle.com/datasets/moltean/fruits) under `Dataset/fruits-360/` (same `Training/` and `Test/` layout as the full set) so `lightweight_cnn.ipynb` runs without extra steps.
+
+To **regenerate** the subset (e.g. after updating the fraction), put the full dataset in `Dataset/fruits-360-full/` and run:
+
+```bash
+python scripts/build_dataset_subset.py
+```
+
+To rebuild in place from an existing full `Dataset/fruits-360/` (this replaces `Training/` and `Test/` there—back up first):
+
+```bash
+python scripts/build_dataset_subset.py --in-place
+```
+
+Optional full copy stays local only: `Dataset/fruits-360-full/` is gitignored.
 
 ## Run webcam inference
 
@@ -32,4 +46,4 @@ Use `python pi_webcam_lcnn_tflite.py --help` for resolution, device index, and h
 
 ## License
 
-After you download Fruits-360, its terms are in `Dataset/fruits-360/LICENSE` on your machine; that tree is gitignored in this repo.
+Fruits-360’s dataset terms ship in `Dataset/fruits-360/LICENSE` in this repo when present from the upstream archive.
