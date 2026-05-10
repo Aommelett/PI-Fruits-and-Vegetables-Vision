@@ -1,0 +1,8 @@
+# Pins match docstrings in pi_webcam_lcnn_tflite.py (NumPy 1.x + OpenCV < 4.10).
+numpy>=1.23,<2
+Pillow
+opencv-python-headless>=4.8,<4.10
+
+# TFLite: use tflite-runtime on Raspberry Pi; on Windows/macOS many setups use tensorflow instead.
+tflite-runtime>=2.14.0; sys_platform == "linux"
+tensorflow-cpu>=2.14.0; sys_platform != "linux"

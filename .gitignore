@@ -1,0 +1,26 @@
+# Fruits-360 images (huge — download separately; see README)
+Dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Training / local artifacts
+*.h5
+*.ckpt
+wandb/
